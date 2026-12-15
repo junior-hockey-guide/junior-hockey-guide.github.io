@@ -1,0 +1,25 @@
+:root{--g:#1d4a38;--g2:#2f6b52;--cream:#faf7f0;--ink:#22231f;--rule:#ddd6c6;--soft:#6d6a60}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.65 Charter,"Bitstream Charter","Sitka Text",Cambria,serif}
+a{color:var(--g2)}a:hover{color:#9a4b12}
+.wrap{max-width:1120px;margin:auto;display:grid;grid-template-columns:230px 1fr;gap:40px;padding:0 24px}
+aside{padding:34px 0;font:15px/1.5 "Avenir Next",Avenir,"Segoe UI",sans-serif}
+aside .brand{display:block;font:700 22px/1.15 Charter,Cambria,serif;color:var(--g);text-decoration:none;margin-bottom:22px}
+aside nav a{display:block;color:var(--ink);text-decoration:none;padding:5px 0 5px 10px;border-left:3px solid transparent}
+aside nav a:hover{border-left-color:var(--g2);color:var(--g)}
+aside .sec{margin-top:18px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+main{padding:34px 0 60px;min-width:0}
+h1{font-size:36px;line-height:1.15;margin:0 0 14px;color:var(--g);font-weight:700}
+h2{font-size:23px;margin:34px 0 10px;color:var(--g)}
+.dek{font-size:20px;color:#45463f;max-width:720px}
+.crumb{font:13px "Avenir Next",Avenir,sans-serif;color:var(--soft);margin-bottom:10px}.crumb a{color:var(--soft)}
+table{width:100%;border-collapse:collapse;font:15px/1.45 "Avenir Next",Avenir,"Segoe UI",sans-serif;background:#fff;border:1px solid var(--rule)}
+th{background:var(--g);color:#fff;text-align:left;padding:8px 10px;font-weight:600}
+td{padding:7px 10px;border-top:1px solid var(--rule)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:16px 0}
+.card{background:#fff;border:1px solid var(--rule);border-top:4px solid var(--g2);padding:14px 16px}
+.card b{display:block;font-size:19px;color:var(--g)}.card span{font:14px "Avenir Next",Avenir,sans-serif;color:var(--soft)}
+dl{display:grid;grid-template-columns:180px 1fr;margin:0;background:#fff;border:1px solid var(--rule);font:15px/1.5 "Avenir Next",Avenir,sans-serif}
+dt,dd{margin:0;padding:8px 12px;border-top:1px solid var(--rule)}dt{font-weight:600;color:var(--g)}
+.src{font:13px/1.5 "Avenir Next",Avenir,sans-serif;color:var(--soft);margin-top:26px}
+footer{grid-column:1/-1;border-top:1px solid var(--rule);padding:18px 0 30px;font:13px "Avenir Next",Avenir,sans-serif;color:var(--soft)}
+@media(max-width:760px){.wrap{grid-template-columns:1fr;gap:0}aside{padding:18px 0 0}aside nav a{display:inline-block;border:0;padding:3px 10px 3px 0}dl{grid-template-columns:1fr}h1{font-size:29px}}
